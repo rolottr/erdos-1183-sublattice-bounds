@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Erdős Problem #1183: Union/Intersection-Closed Families with Prescribed Member Sizes — Birkhoff Upper Bound UB_M, Exactness, Cut-Lemma Refutations, Product-Layer Lower Bound, and Rank-Colouring Bridge (Lean 4)"
+type: software
+version: "0.1.0"
+date-released: "2026-12-24"
+license: "Apache-2.0"
+repository-code: "https://github.com/rolottr/erdos-1183-sublattice-bounds"
+authors:
+  - given-names: "Nicolas Fernando"
+    family-names: "Martini"
+    email: "nmartini.dev@gmail.com"
+    alias: "rolottr"
+abstract: >-
+  Lean 4 (Lean and Mathlib v4.37.0, module system) formalization of the extremal theory of
+  H(T) — the maximum cardinality of a finite family of sets closed under unions and intersections
+  whose member cardinalities all lie in a finite set T of natural numbers — and its bridge to
+  the Erdős Problem #1183 function f(n). Proved with zero sorry outside Challenge.lean, zero
+  admit, zero native_decide, and standard axioms only (propext, Classical.choice, Quot.sound):
+  (1) the complete maximal-antichain upper bound |F| <= UB(T) and H(T) <= UB(T) for every finite
+  size set T via a set-level Birkhoff representation, maximal join-irreducibles, fibre partition,
+  induction on |T|, and complement reflection; (2) exactness UB(T) = 2^(max T) on full cubes and
+  UB(ap a d n) = H(ap a d n) = 2^n on arithmetic progressions; (3) H({0,1,2,3}) = 8 refuting the
+  naive top-element single-weight cut lemma, subadditivity over separated bands, and the band
+  cut lemma; (4) Lemma PF (product-layer multi-scale lower bound 2^c0 * |TAIL| <= H(T)); (5) the
+  x2 doubling construction 9 * 2^(L - 1) <= H(td3 L) for L >= 2; and (6) the bridges from the
+  upstream function f(n) to H on arbitrary 2-colourings and on rank colourings. The upstream
+  conjecture erdos_1183.parts.i (estimating f(n)) remains open and is not claimed here.
+keywords:
+  - Erdős problems
+  - Erdős #1183
+  - Lean 4
+  - Mathlib
+  - distributive lattices
+  - Birkhoff representation
+  - extremal combinatorics
+  - formal verification

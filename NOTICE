@@ -1,0 +1,25 @@
+Erdős Problem #1183 — union/intersection-closed families and the complete maximal-antichain
+upper bound (Lean 4 / Mathlib formalization)
+Copyright 2026 Nicolas Fernando Martini
+
+This repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party notice:
+
+This repository restates, word for word, the definitions `IsMonochromatic`, `f`, and `F` from
+`FormalConjectures/ErdosProblems/1183.lean` of `google-deepmind/formal-conjectures`
+(pinned commit `064100a8918e62900d24066f9c66a6976d8366bb`, original file SHA-256
+`db6b4d8a05a16c9bced8ff28646386f5801c07d543445059c2b050fef991f89e`, 8,086 bytes, Apache-2.0,
+Copyright 2026 The Formal Conjectures Authors):
+  https://github.com/google-deepmind/formal-conjectures/blob/064100a8918e62900d24066f9c66a6976d8366bb/FormalConjectures/ErdosProblems/1183.lean
+
+A verbatim copy of that file is stored as `upstream/UPSTREAM_1183.lean` (see
+`upstream/UPSTREAM_COMMIT.txt` and `upstream/UPSTREAM_PATH.txt`) and is not imported or compiled.
+No theorem of this repository restates or proves an upstream theorem; `erdos_1183.parts.i`
+remains open and is not claimed here.
+
+Mathlib (`leanprover-community/mathlib4`, Apache-2.0) is used as a Lake dependency at the pinned
+revision recorded in `lake-manifest.json`.
+
+Erdős Problem #1183 is due to Paul Erdős and Stanislaw Ulam; the problem statement is catalogued
+at https://www.erdosproblems.com/1183 and https://erdosproblems.ai/problems/1183 .

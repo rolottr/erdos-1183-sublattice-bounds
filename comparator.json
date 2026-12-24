@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos1183.ub_main",
+    "Erdos1183.H_le_ub",
+    "Erdos1183.ub_eq_two_pow",
+    "Erdos1183.ub_ap",
+    "Erdos1183.H_ap",
+    "Erdos1183.H_cube4",
+    "Erdos1183.cut_single_false",
+    "Erdos1183.subadditive_false",
+    "Erdos1183.cut_band_false",
+    "Erdos1183.lemma_PF",
+    "Erdos1183.lemma_PF_H",
+    "Erdos1183.x2_doubling",
+    "Erdos1183.Upstream.f_le_H_max",
+    "Erdos1183.Upstream.f_le_ranks",
+    "Erdos1183.Upstream.rank_family_attains"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
