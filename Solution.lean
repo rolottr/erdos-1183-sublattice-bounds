@@ -3,8 +3,8 @@ module
 public import Erdos1183
 
 /-!
-# Solution: Erdős Problem #1183 — union/intersection-closed families and the complete
-maximal-antichain upper bound
+# Solution: Erdős Problem #1183 — union/intersection-closed families: the upper bounds for `H` and the
+uniform lower bound for `f`
 
 Proves every theorem stated in `Challenge.lean` by delegating to its `_thm` backing theorem in the
 `Erdos1183` modules, over the definitions restated in `Challenge.lean`.
@@ -21,7 +21,7 @@ upstream problem `erdos_1183.parts.i` (estimating `f(n)`) remains open and is no
 namespace Erdos1183
 
 section
-open Filter Asymptotics
+open scoped Classical
 
 /-- Proved from `ub_main_thm` (`Erdos1183/Main.lean`). -/
 
@@ -106,8 +106,21 @@ theorem x2_doubling (L : ℕ) (hL : 2 ≤ L) : 9 * 2 ^ (L - 1) ≤ H (td3 L) :=
 end
 
 section
+open Recipe Cert
+
+/-- Proved from `cert_exists_thm` (`Erdos1183/Certificate.lean`). -/
+
+theorem cert_exists :
+    ∃ c : Cert, ok 0 0 0 (Cert.node c (mirror c)) = true ∧ depth c ≤ 62 :=
+  cert_exists_thm
+
+end
+
 namespace Upstream
+
+section
 open Filter Asymptotics
+open scoped Classical
 
 /-- Proved from `f_le_H_max_thm` (`Erdos1183/Upstream.lean`). -/
 
@@ -130,8 +143,30 @@ theorem rank_family_attains {n : ℕ} (w : Fin (n + 1) → Bool) (b : Bool) :
         ℱ.card = H (ranks w b) :=
   rank_family_attains_thm w b
 
-end Upstream
+end
+
+section
+open scoped Classical
+
+/-- Proved from `f_lower_bound_thm` (`Erdos1183/LowerBoundCert.lean`). -/
+
+theorem f_lower_bound (n : ℕ) : 611 * n ≤ 1000 * f n + 611 * need 62 62 :=
+  f_lower_bound_thm n
+
+/-- Proved from `f_lower_bound_real_thm` (`Erdos1183/LowerBoundCert.lean`). -/
+
+theorem f_lower_bound_real (n : ℕ) :
+    (611 / 1000 : ℝ) * n - (611 / 1000) * ((need 62 62 : ℕ) : ℝ) ≤ (f n : ℝ) :=
+  f_lower_bound_real_thm n
+
+/-- Proved from `f_lower_bound_beats_53_88_thm` (`Erdos1183/LowerBoundCert.lean`). -/
+
+theorem f_lower_bound_beats_53_88 (n : ℕ) :
+    (53 / 88 : ℝ) * n - (611 / 1000 : ℝ) * ((need 62 62 : ℕ) : ℝ) ≤ (f n : ℝ) :=
+  f_lower_bound_beats_53_88_thm n
 
 end
+
+end Upstream
 
 end Erdos1183

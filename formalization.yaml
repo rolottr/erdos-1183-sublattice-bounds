@@ -3,8 +3,8 @@
 version: "v0.4"
 
 project:
-  name: "Erdős Problem #1183: union/intersection-closed families with prescribed member sizes — the complete maximal-antichain upper bound H(T) ≤ UB(T), exactness on cubes and arithmetic progressions, the product-layer and ×2 lower bounds, and the rank-colouring bridge to f(n)"
-  description: "Erdős Problem #1183 asks to estimate f(n), the largest m such that every 2-colouring of the subsets of {1, …, n} has a monochromatic family of at least m sets closed under unions and intersections (Erdos1183.IsMonochromatic and Erdos1183.f in google-deepmind/formal-conjectures, FormalConjectures/ErdosProblems/1183.lean, pinned commit 064100a8918e62900d24066f9c66a6976d8366bb, file SHA-256 db6b4d8a05a16c9bced8ff28646386f5801c07d543445059c2b050fef991f89e, 8,086 bytes). The upstream problem erdos_1183.parts.i (estimating f(n)) is open and is NOT claimed here, and no theorem of this project restates an upstream theorem. This source-based entry formalizes the extremal theory of the function H(T) — the largest union/intersection-closed family whose member cardinalities all lie in a finite size set T — and its bridge to f: (1) the complete maximal-antichain upper bound H(T) ≤ UB(T) for EVERY finite T, proved from a set-level Birkhoff representation (join-irreducibles, private sets and weights, the maximal-antichain fibre partition, induction on |T|, and the complement family for the reflected bound) with no chain-block assumption; (2) exactness UB(T) = 2 ^ tmax T on full cubes and UB = H = 2 ^ n on arithmetic progressions; (3) the exact value H {0,1,2,3} = 8 refuting the naive top-element single-weight cut lemma and the additive and band cut lemmas for separated bands; (4) Lemma PF, the product-layer multi-scale lower bound 2 ^ c₀ * |TAIL| ≤ H T; (5) the ×2 doubling construction 9 * 2 ^ (L − 1) ≤ H (td3 L) on the isolated d = 3 cluster; (6) the bridge f n ≤ max (H (sizeSet c false)) (H (sizeSet c true)) for every 2-colouring, the rank-colouring reduction f n ≤ max (H (ranks w false)) (H (ranks w true)) with the exact identity max monochromatic closed family of colour b = H (ranks w b) for rank colourings. 15 compared theorems in Challenge.lean / Solution.lean, zero sorry outside Challenge.lean, zero admit, zero native_decide, standard axioms only; Lean 4 v4.37.0, Mathlib v4.37.0, module system; lake build 0 errors 0 warnings, lake comparator 'Your solution is okay!', lean_gate.py RESULT: PASS (leanchecker kernel replay of all 12 modules, out-of-band axiom audit on all 30 public and backing declarations), second kernels con-ron and nanoda accept the exported Solution module. Not proved and not claimed: erdos_1183.parts.i/ii/iii or any new asymptotic bound on f(n)."
+  name: "Erdős Problem #1183: union/intersection-closed families with prescribed member sizes — the upper bounds H(T) ≤ UB(T), and the uniform lower bound f(n) ≥ 611n/1000 − O(1) from a kernel-verified prefix-tree certificate"
+  description: "Erdős Problem #1183 asks to estimate f(n), the largest m such that every 2-colouring of the subsets of {1, …, n} has a monochromatic family of at least m sets closed under unions and intersections (Erdos1183.IsMonochromatic and Erdos1183.f in google-deepmind/formal-conjectures, FormalConjectures/ErdosProblems/1183.lean, pinned commit 064100a8918e62900d24066f9c66a6976d8366bb, file SHA-256 db6b4d8a05a16c9bced8ff28646386f5801c07d543445059c2b050fef991f89e, 8,086 bytes). The upstream problem erdos_1183.parts.i (estimating f(n)) is open and is NOT claimed here, and no theorem of this project restates an upstream theorem. This source-based entry (version 0.2.0, extending PALOMAR-2026-12-24-000275 v1) has two parts. (A) The extremal theory of the function H(T) — the largest union/intersection-closed family whose member cardinalities all lie in a finite size set T — and its bridge to f, unchanged from version 0.1.0: (1) the complete maximal-antichain upper bound H(T) ≤ UB(T) for EVERY finite T, proved from a set-level Birkhoff representation with no chain-block assumption; (2) exactness UB(T) = 2 ^ tmax T on full cubes and UB = H = 2 ^ n on arithmetic progressions; (3) H {0,1,2,3} = 8 refuting the naive cut lemmas; (4) Lemma PF, the product-layer lower bound 2 ^ c₀ * |TAIL| ≤ H T; (5) the ×2 doubling construction; (6) the bridge f n ≤ max (H (sizeSet c false)) (H (sizeSet c true)) and the rank-colouring reduction. (B) The uniform lower bound (new in version 0.2.0): (7) a prefix-tree certificate at the paired ratio 611/500 — every binary rank word has a prefix whose two colour classes carry explicit union/intersection-closed families with a certified paired size of at least 611/500 per letter; the half-tree for words starting with one letter has 83,665 leaves and depth 62, its colour mirror covers the other first letter, and it is compiled into 574 Lean modules, each carrying a kernel-evaluated theorem for its subtree; (8) the transfer: a finite Ramsey theorem for colourings of subsets (proved here; Mathlib v4.37.0 has none) selects a large rank-homogeneous set, a rounds lemma glues the recipe families round after round with a merge loss of at most one member in total per round, and yields for every n a monochromatic closed family of at least 611 (n + 1 − N)/1000 members, N = need 62 62; (9) hence 611 * n ≤ 1000 * f n + 611 * need 62 62, i.e. f(n) ≥ 611n/1000 − 611 * need 62 62 / 1000, over the naturals and over the reals, and in the form 53n/88 − O(1) of the published bound. The additive constant is explicit but enormous (a tower of Ramsey numbers); the slope 611/1000 = 0.611 exceeds the 53/88 = 0.60227… of Ali Uyar (15 December 2026). 19 compared theorems in Challenge.lean / Solution.lean, zero sorry outside Challenge.lean, zero admit, zero native_decide, standard axioms only; Lean 4 v4.37.0, Mathlib v4.37.0, module system; lake build 0 errors 0 warnings, lake comparator 'Your solution is okay!', second kernels con-ron and nanoda accept the exported Solution module. Not proved and not claimed: erdos_1183.parts.i/ii/iii, the value of the growth constant of f, the S ≤ v·P conjecture (NA1) of the author's notes, or Lemma SG / DOM."
   authors:
     - "Nicolas Fernando Martini"
   responsible_maintainers:
@@ -22,23 +22,22 @@ sources:
     location: "https://www.erdosproblems.com/1183"
     relationship: "background"
     author_endorsement: "not-contacted"
-    note: "Original problem source (P. Erdős, [Er78, p. 39], a problem of Erdős and Ulam) and catalogue page, read 2026-12-24. The page records that the bound f(n) ≥ (n + 1)/2 is trivial and that Erdős cited Howorka, without reference, for F(n) > n^(ω(n)) under colourings in which all subsets of the same size receive the same colour."
-  - title: "Erdős Problem 1183 — status and proof claims (erdosproblems.ai)"
+    note: "Original problem source (P. Erdős, [Er78, p. 39], a problem of Erdős and Ulam) and catalogue page, read 2026-12-25. The page records that the bound f(n) ≥ (n + 1)/2 is trivial and that Erdős cited Howorka, without reference, for F(n) > n^(ω(n)) under colourings in which all subsets of the same size receive the same colour."
+  - title: "Erdős Problem 1183 — status and proof claims (erdosproblems.ai and erdosledger.com)"
     type: "web discussion"
     location: "https://erdosproblems.ai/problems/1183"
     relationship: "background"
     author_endorsement: "not-contacted"
-    note: "Status read on 2026-12-24 (page and API): erdosproblems.ai reports the two growth questions of the union-only function F(n) (upstream erdos_1183.parts.iii) as solved, crediting Bhattacharjee, Mandal and Bhattacharya and Leung's Lean proof claim; partial bounds by Chojecki and Star Fleet Math are listed; the estimate of f(n) (parts.i) remains open. Cited without judgment; none of these results is used or claimed here."
+    note: "Status read on 2026-12-25: erdosproblems.ai reports the two growth questions of the union-only function F(n) (upstream erdos_1183.parts.iii) as solved, crediting Bhattacharjee, Mandal and Bhattacharya and Leung's Lean proof claim; partial bounds by Chojecki and Star Fleet Math are listed; erdosledger.com/problems/1183 (as of 2026-12-25) lists status partial (group open) with part i (estimating f(n)) Open and no recorded bounds. Cited without judgment; none of these results is used or claimed here."
   - title: "Erdős Problem #1183 — status and working report (erdosproblemaday.com)"
     type: "web discussion"
     location: "https://erdosproblemaday.com/problem/1183"
     relationship: "background"
     author_endorsement: "not-contacted"
-    note: "Status read on 2026-12-24: lists problem #1183 as OPEN; working report (https://erdosproblemaday.com/report/1183, 2026-08-12) records exact exhaustive certificates f(1..7) = 1, 2, 2, 3, 3, 4, 4 and F(1..7) = 1, 2, 2, 3, 4, 5, 7."
+    note: "Status read on 2026-12-25: lists problem #1183 as OPEN; working report (https://erdosproblemaday.com/report/1183, 2026-08-12) records exact exhaustive certificates f(1..7) = 1, 2, 2, 3, 3, 4, 4 and F(1..7) = 1, 2, 2, 3, 4, 5, 7."
   - title: "FormalConjectures/ErdosProblems/1183.lean"
-    contributors:
-      - name: "The Formal Conjectures Authors"
-        role: "author"
+    authors:
+      - The Formal Conjectures Authors
     type: "other"
     location: "https://github.com/google-deepmind/formal-conjectures/blob/064100a8918e62900d24066f9c66a6976d8366bb/FormalConjectures/ErdosProblems/1183.lean"
     license: "Apache-2.0"
@@ -46,87 +45,86 @@ sources:
     author_endorsement: "not-contacted"
     note: "Source of the definitions IsMonochromatic, f and F, copied word for word into Erdos1183/Upstream.lean (IsMonochromatic and f also into Challenge.lean) and vendored as upstream/UPSTREAM_1183.lean (SHA-256 db6b4d8a05a16c9bced8ff28646386f5801c07d543445059c2b050fef991f89e, 8,086 bytes). scripts/check_statements.py compares their text with the vendored file; that is a text comparison, not a kernel check. No theorem of this project restates or re-proves an upstream theorem; the open statements erdos_1183.parts.i/ii and the solved erdos_1183.parts.iii are not claimed."
   - title: "Birkhoff, G. (1937). Rings of sets. Duke Mathematical Journal 3(3), 443–454"
-    contributors:
-      - name: "Garrett Birkhoff"
-        role: "author"
-    type: "article"
+    authors:
+      - Garrett Birkhoff
+    type: "paper"
     location: "https://doi.org/10.1215/S0012-7094-37-00334-X"
     relationship: "background"
     author_endorsement: "not-contacted"
     note: "Birkhoff's representation theorem for finite distributive lattices (every element is a join of join-irreducibles; the lattice is the lattice of down-sets of its join-irreducible poset). The classical theorem is re-proved here at the set level in Erdos1183/Basic.lean and Erdos1183/Birkhoff.lean; no Mathlib formalization of it is used."
-  - title: "Author's research notes (2026): the complete maximal-antichain upper bound for union/intersection-closed families with prescribed member sizes, the product-layer lower bound, and the ×2 doubling construction"
-    contributors:
-      - name: "Nicolas Fernando Martini"
-        role: "author"
+  - title: "Author's research notes (2026): the complete maximal-antichain upper bound for union/intersection-closed families with prescribed member sizes, the product-layer lower bound and the ×2 doubling construction"
+    authors:
+      - Nicolas Fernando Martini
     type: "other"
     location: "https://github.com/rolottr/erdos-1183-sublattice-bounds"
     license: "Apache-2.0"
     relationship: "formalizes"
     author_endorsement: "participated"
-    note: "The mathematical development formalized directly in this repository: the UB recurrence over cube-valid weight multisets with dual reflection (Erdos1183/UB.lean, Erdos1183/Main.lean), exactness on full cubes and arithmetic progressions (Erdos1183/Extremal.lean), refutation of the naive cut lemmas (Erdos1183/Cut.lean), Lemma PF product-layer lower bound (Erdos1183/Product.lean), the ×2 core × top-cube doubling family (Erdos1183/Doubling.lean), and the bridge to upstream f (Erdos1183/Upstream.lean)."
+    note: "The mathematical content of the upper-bound part follows these notes: the UB_M recurrence over cube-valid weight multisets with the dual reflection, Lemma PF (product layer), the ×2 core × top-cube doubling family, and the refutation of the naive cut lemmas. The transfer of version 0.2.0 (the rounds lemma with its merge accounting, the Ramsey module written for it, and the certificate tree at 611/500) was developed for this formalization. The notes' word-level claims (S ≤ v·P / NA1, sumGrid, LB_4, Lemma SG) are NOT formalized and remain unproved here."
   - title: "Rank Words and a Lower Bound for Monochromatic Sublattices"
-    contributors:
-      - name: "Ali Uyar"
-        role: "author"
-    type: "preprint"
+    authors:
+      - Ali Uyar
+    type: "paper"
     id: "https://doi.org/10.5281/zenodo.25228116"
-    location: "https://github.com/aliuyar1234/verified-discrete-frontiers/tree/main/results/206-erdos-ulam-1183"
+    location: "Zenodo, version 1, published 2026-12-15; software: https://github.com/aliuyar1234/verified-discrete-frontiers/tree/main/results/206-erdos-ulam-1183 (Lean 4.37.0)"
     license: "CC-BY-4.0 (preprint); MIT (Lean code)"
-    relationship: "background"
+    relationship: "adapts"
     author_endorsement: "not-contacted"
-    note: "Cited without judgment. According to its Zenodo record (version 1, published 2026-12-15, read 2026-12-24), the preprint proves that at least 53n/88 − O(1) subsets of one colour form a family closed under union and intersection and reduces the linear-growth question to binary words of length n + 1 (rank colourings); the main results are formalized in Lean 4.37.0, and independent human peer review is pending. None of its statements is proved, adapted or used here: this repository develops the extremal function H(T) of families with prescribed member sizes and its upper bound UB(T) (Birkhoff decomposition, Lemma PF, the ×2 construction), and its rank-colouring bridge (Erdos1183.Upstream.f_le_ranks, Erdos1183.Upstream.rank_family_attains) is not claimed as new."
+    note: "The lower bound of version 0.2.0 adapts the mathematical framework of this preprint (read on its Zenodo record, its project page and its public repository on 2026-12-25): the reduction of the question to binary rank words, the three constructions for a single colour (called chain, join and double in this repository), and the plan of a finite prefix-tree certificate transferred to arbitrary colourings by a Ramsey argument, which there yields 53n/88 − O(1) from a tree of 21,616 terminal prefixes at the paired ratio 6/5. What is new here: the Lean 4 code (no file of that repository is copied, ported or imported), the certificate at the paired ratio 611/500 (83,665 leaves, depth 62) with its 574-module kernel verification, the rounds lemma and its merge accounting, and the resulting bound f(n) ≥ 611n/1000 − O(1). The same recipe system reproduces the published figure of 21,616 terminal prefixes at 6/5. The upper-bound part of this repository (H(T), UB(T), Lemma PF, the ×2 construction) does not use this work; its rank-colouring bridge (Erdos1183.Upstream.f_le_ranks, Erdos1183.Upstream.rank_family_attains) is a classical observation and is not claimed as new. Independent human peer review of that preprint is pending; it is cited without judgment of its correctness."
   - title: "Erdos problem 1183, union-only function: F(8) = 8, with checkable LRAT certificates"
-    contributors:
-      - name: "backlands420"
-        role: "author"
+    authors:
+      - backlands420
     type: "other"
-    location: "https://github.com/backlands420/erdos-1183-f8"
+    location: "https://github.com/backlands420/erdos-1183-f8; https://erdosproblemaday.com/submission/zzek35 (2026-12-22, VERIFIED, claimed PARTIAL)"
     relationship: "background"
     author_endorsement: "not-contacted"
-    note: "Outside exact computation for the union-only function F (also submitted at https://erdosproblemaday.com/submission/zzek35 on 2026-12-22, VERIFIED, claimed PARTIAL); unrelated to the theorems proved in this entry. Cited for completeness of the prior-work record."
+    note: "Outside exact computation for the union-only function F; unrelated to the theorems proved in this entry. Cited for completeness of the prior-work record."
+  - title: "Erdős Problem 1183 — exact value f(11) = 7 (finite partial result)"
+    authors:
+      - davidbp87-droid
+    type: "other"
+    location: "https://github.com/davidbp87-droid/erdos-1183-f11 (25 December 2026)"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "Cited without judgment (read 2026-12-25): a finite partial result — exact f(11) = 7 from a rank-colouring upper bound with SAT/DRAT certificates and an independent lower certificate. It does not address the growth of f and states no uniform linear lower bound beyond f(n) ≥ (n+3)/2; not used and not claimed here."
   - title: "Resolving Erdős–Ulam Monochromatic Union-Closed Families Conjectures (Erdős Problem 1183, growth questions)"
-    contributors:
-      - name: "Deep Bhattacharjee"
-        role: "author"
-      - name: "Priyabrata Mandal"
-        role: "author"
-      - name: "Ushashi Bhattacharya"
-        role: "author"
-    type: "preprint"
+    authors:
+      - Deep Bhattacharjee
+      - Priyabrata Mandal
+      - Ushashi Bhattacharya
+    type: "paper"
     id: "https://doi.org/10.5281/zenodo.23050879"
     location: "arXiv:2610.02833"
     relationship: "background"
     author_endorsement: "not-contacted"
-    note: "Cited without judgment: erdosproblems.ai reports the two growth questions of the union-only function F(n) (upstream erdos_1183.parts.iii) as proved by this preprint. Not used and not claimed here."
+    note: "Cited without judgment: erdosproblems.ai reports the two growth questions of the union-only function F(n) (upstream erdos_1183.parts.iii) as proved by this preprint. Its Zenodo record (version 5, 14 October 2026, read on 2026-12-25) also states, for families closed under union and intersection, the lattice bounds 11n/20 ≤ f(n) ≤ (2+o(1)) n log₂ n. None of these bounds is used or claimed here."
   - title: "Proof of Erdős Problem 1183 Part (iii) (Monochromatic Union-Closed Families) — Palomar PALOMAR-2026-12-10-000008"
-    contributors:
-      - name: "Mira Leung"
-        role: "author"
+    authors:
+      - Mira Leung
     type: "other"
     id: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000008&version=1"
     relationship: "background"
     author_endorsement: "not-contacted"
     note: "Cited without judgment: registered Lean proof of erdos_1183.parts.iii, linked from the upstream file. Not imported, not used, not compared."
   - title: "Monochromatic union-closed and lattice subfamilies of the Boolean lattice"
-    contributors:
-      - name: "Przemyslaw Chojecki"
-        role: "author"
-    type: "preprint"
+    authors:
+      - Przemyslaw Chojecki
+    type: "paper"
     location: "https://www.ulam.ai/research/erdos1183.pdf"
     relationship: "background"
     author_endorsement: "not-contacted"
     note: "Cited without judgment: partial upper bounds for F(n) and f(n) as listed by erdosproblems.ai. Not used here."
 
 fidelity:
-  divergences: "No theorem of this project restates an upstream theorem. The upstream definitions IsMonochromatic, f and F are copied word for word from the pinned upstream file into Erdos1183/Upstream.lean (IsMonochromatic and f also into Challenge.lean) and compared with the vendored copy (SHA-256 db6b4d8a05a16c9bced8ff28646386f5801c07d543445059c2b050fef991f89e, 8,086 bytes) by scripts/check_statements.py, with 5 planted negative controls; this is a text comparison, not a kernel check (the upstream package is not a lake dependency of this project). The 15 compared theorems are new statements over the project's own definitions (UIClosed, UB, H, ap, prod2, td3, sizeSet, rankColoring, ranks)."
+  divergences: "No theorem of this project restates an upstream theorem. The upstream definitions IsMonochromatic, f and F are copied word for word from the pinned upstream file into Erdos1183/Upstream.lean (IsMonochromatic and f also into Challenge.lean) and compared with the vendored copy (SHA-256 db6b4d8a05a16c9bced8ff28646386f5801c07d543445059c2b050fef991f89e, 8,086 bytes) by scripts/check_statements.py, with 5 planted negative controls; this is a text comparison, not a kernel check (the upstream package is not a lake dependency of this project). The 19 compared theorems are new statements over the project's own definitions (UIClosed, UB, H, ap, prod2, td3, sizeSet, rankColoring, ranks, Recipe, Cert, ok, poolF, ramseyN, need). The lower bound is stated with its own explicit additive constant 611 * need 62 62 / 1000 rather than as an asymptotic O(1), and that constant is not compared with that of any other work."
 
 related_formalizations:
   - id: "https://github.com/google-deepmind/formal-conjectures/blob/064100a8918e62900d24066f9c66a6976d8366bb/FormalConjectures/ErdosProblems/1183.lean"
     relationship: "other"
     note: "Source of the definitions IsMonochromatic, f and F copied word for word; no theorem restated. The upstream file declares erdos_1183.parts.i/ii open and links a proof of parts.iii (Palomar PALOMAR-2026-12-10-000008)."
   - id: "https://github.com/aliuyar1234/verified-discrete-frontiers/tree/main/results/206-erdos-ulam-1183"
-    relationship: "independent"
-    note: "Ali Uyar's Lean 4.37.0 formalization (preprint doi:10.5281/zenodo.25228116, 2026-12-15) of a 53n/88 − O(1) lower bound and an asymptotic rank-colouring reduction. Independent development: this repository proves none of its statements; its own rank-colouring bridge is not claimed as new."
+    relationship: "adapts"
+    note: "Ali Uyar's Lean 4.37.0 formalization (preprint doi:10.5281/zenodo.25228116, 2026-12-15, ORCID 0009-0005-7490-8446) of a 53n/88 − O(1) lower bound and an asymptotic rank-colouring reduction. The mathematical framework (rank words, the three single-colour constructions, prefix-tree certificate plus Ramsey transfer) is adapted for the lower bound of this repository with full credit; the Lean code here is original and shares no file with it, and the numerical bound proved here (611/1000 per letter, i.e. 611n/1000 − O(1)) is stronger. The statements of that work are neither imported nor compared."
   - id: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000008&version=1"
     relationship: "independent"
     note: "Leung's registered Lean proof of erdos_1183.parts.iii; not imported, not used, not compared."
@@ -135,7 +133,7 @@ repository:
   role: "substantive-development"
 
 status:
-  scope: "15 compared theorems over the project's own definitions: ub_main (H(T) ≤ UB(T) for every finite size set T and every finite union/intersection-closed family, no chain-block assumption), H_le_ub, ub_eq_two_pow, ub_ap, H_ap, H_cube4, cut_single_false (the top-element single-weight cut), subadditive_false, cut_band_false, lemma_PF, lemma_PF_H, x2_doubling, f_le_H_max, f_le_ranks, rank_family_attains. Zero sorry in Solution.lean and every imported module, zero admit, zero native_decide, standard axioms only. Not proved and not claimed: erdos_1183.parts.i, parts.ii, parts.iii, or any new asymptotic bound on f(n). Provenance is pure source-based: the author's research notes are the formalized source; the upstream file, Birkhoff's classical theorem, the Erdős problem pages and the outside work (Ali Uyar; backlands420; Bhattacharjee, Mandal and Bhattacharya; Leung; Chojecki) are cited as other or background; no original-proof entry is declared."
+  scope: "19 compared theorems over the project's own definitions: ub_main (H(T) ≤ UB(T) for every finite size set T and every finite union/intersection-closed family, no chain-block assumption), H_le_ub, ub_eq_two_pow, ub_ap, H_ap, H_cube4, cut_single_false (the top-element single-weight cut), subadditive_false, cut_band_false, lemma_PF, lemma_PF_H, x2_doubling, f_le_H_max, f_le_ranks, rank_family_attains (the 15 theorems of version 0.1.0, unchanged); and cert_exists (a passing prefix-tree certificate of depth 62 at the paired ratio 611/500, its 574 chunk theorems kernel-evaluated), f_lower_bound (611 * n ≤ 1000 * f n + 611 * need 62 62 for every n), f_lower_bound_real and f_lower_bound_beats_53_88. Zero sorry in Solution.lean and every imported module, zero admit, zero native_decide, standard axioms only. The lower bound holds for every n with the explicit additive constant 611 * need 62 62 / 1000, where need 62 62 is the pool bound of the finite Ramsey argument (a tower of Ramsey numbers); no smaller additive constant is claimed. Not proved and not claimed: erdos_1183.parts.i, parts.ii, parts.iii; the growth constant of f; that 611/500 is the largest paired ratio of the recipe system (the paired ratio 612/500 was not closed within 64 letters by an unformalized search); the S ≤ v·P conjecture (NA1) and the word-level quantities of the author's notes; Lemma SG / DOM. Provenance is source-based: the author's research notes are the formalized source of the upper-bound part; the rank-word framework of Ali Uyar is the adapted source of the lower bound; the upstream file, Birkhoff's classical theorem, the Erdős problem pages and the other outside work (backlands420; davidbp87-droid; Bhattacharjee, Mandal and Bhattacharya; Leung; Chojecki) are cited as other or background; no original-proof entry is declared."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -146,21 +144,24 @@ status:
 automation:
   methods:
     - method: "agent"
-      models: ["Z.AI GLM-5.4 High"]
-      framework: "Agent-written Lean 4 / Mathlib v4.37.0 formalization in the Lean module system, Challenge/Solution split generated verbatim from the proof modules, and exact-text statement checker with planted negative controls, supervised by Nicolas Fernando Martini"
-      tool_setup: "An agent session using Z.AI GLM-5.4 High authored the 12 Lean modules (Erdos1183/Basic, Birkhoff, UB, Bridge, Main, Extremal, Cut, Product, Doubling, Upstream, the umbrella Erdos1183.lean, and the generated Challenge.lean / Solution.lean) and the Python scripts (scripts/gen_challenge.py, scripts/check_statements.py), verified mechanically by lake build (0 errors, 0 warnings outside the 15 deliberate Challenge holes), lake comparator (15 theorems, permitted axioms propext / Quot.sound / Classical.choice), scripts/lean_gate.py (source scan, leanchecker kernel replay of all 12 modules, out-of-band axiom audit on all 30 declarations), the second kernels con-ron and nanoda on the exported Solution module, and scripts/check_statements.py --self-test (5 planted violations)."
+      models: ["GLM-5.4 (Z.AI)"]
+      framework: "Agent-written Lean 4 / Mathlib v4.37.0 formalization in the Lean module system, supervised by Nicolas Fernando Martini; Challenge/Solution split generated verbatim from the proof modules; exact-text statement checker with planted negative controls"
+      tool_setup: "Agent sessions running GLM-5.4 (Z.AI) authored the hand-written Lean modules (Erdos1183/Basic, Birkhoff, UB, Bridge, Main, Extremal, Cut, Product, Doubling, Upstream, CertCore, Recipe, Cert, Ramsey, Rounds, LowerBound, and the umbrella Erdos1183.lean), the generated certificate modules (Erdos1183/CertChunks/C0001 … C0574, Erdos1183/Certificate.lean, Erdos1183/LowerBoundCert.lean), Challenge.lean / Solution.lean (via scripts/gen_challenge.py), and the Python verification scripts (scripts/gen_challenge.py, scripts/check_statements.py). Mechanical checks: lake build (0 errors, 0 warnings outside the 19 deliberate Challenge holes), lake comparator (19 theorems, permitted axioms propext / Quot.sound / Classical.choice), leanchecker kernel replay of all modules and out-of-band axiom audit, the independent second kernels con-ron and nanoda on the exported Solution module, scripts/check_statements.py --self-test (5 planted violations), and an independent exact-arithmetic Python replay of the certificate tree from the Lean files (with four planted faults)."
     - method: "agent"
-      models: ["Google Gemini"]
-      framework: "Independent cross-family proof-blind statement check and blind adversarial review"
-      tool_setup: "Separate Google Gemini agent sessions conducted (1) a proof-blind statement check on Challenge.lean, comparator.json, and upstream/UPSTREAM_1183.lean (verdict: MATCH / NON-VACUOUS, 15/15 theorems verified, 2026-12-23) and (2) an independent blind adversarial review of the frozen Lean sources, build/kernel logs, and scripts (verdict: NO OBJECTION FOUND, 0 blocking and 0 non-blocking findings, 2026-12-23). All Lean files, comparator.json, lake-manifest.json, and lean-toolchain in this release are byte-identical to that reviewed revision."
-  notes: "Everything reported as checked was verified mechanically by the Lean 4 kernel, leanchecker, Comparator, the second kernels con-ron and nanoda, and the verification scripts; no human mathematician peer review has been conducted."
+      models: ["Gemini 4 Neon (Google)"]
+      framework: "Independent cross-family proof-blind statement checks and blind adversarial reviews of version 0.1.0 (15 theorems) and version 0.2.0 (all 19 theorems), by a model family other than the one that wrote the Lean code"
+      tool_setup: "Separate Gemini 4 Neon (high effort) agent sessions conducted (1) on 2026-12-23, proof-blind statement check (MATCH / NON-VACUOUS 15/15) and blind adversarial review (NO OBJECTION FOUND) of version 0.1.0; and (2) on 2026-12-25, proof-blind statement check of all 19 theorems of version 0.2.0 reading only Challenge.lean, comparator.json, metadata, and the vendored/live upstream file (MATCH / NON-VACUOUS 19/19), and a separate blind adversarial review of the Lean sources, Gate-0 Python certificate replay on a fresh read-only copy, originality comparison against Ali Uyar's repository, and kernel logs (NO OBJECTION FOUND). Minor non-blocking docstring, prose, and metadata cleanups flagged in the 2026-12-25 reviews were applied afterwards with zero non-comment Lean code changes."
+  notes: "Everything reported as checked was verified mechanically by the Lean 4 kernel, leanchecker, lake comparator, the independent second kernels con-ron and nanoda, and the Python scripts. Nicolas Fernando Martini supervised the agent sessions and maintains the repository; no human mathematician peer review has been conducted. The certificate tree was found by an exact search over binary rank words and is verified by the Lean kernel theorem by theorem; the search itself is not part of the proof."
 
 review:
   status: "agent-reviewed"
   reviewers:
-    - "Mechanical: Lean 4 kernel, leanchecker kernel replay (scripts/lean_gate.py), lake comparator, second kernels (con-ron, nanoda), scripts/check_statements.py"
-    - "Independent cross-family AI reviews (Google Gemini, 2026-12-23): proof-blind statement check (MATCH / NON-VACUOUS 15/15) and blind adversarial review (NO OBJECTION FOUND)"
-  notes: "No human mathematician peer review has been performed. Over three revisions on 2026-12-23, independent Google Gemini proof-blind statement checks and blind adversarial reviews led to removing two theorems that duplicated an upstream textbook bound, strengthening the cut-lemma refutations (including stating cut_single_false as the top-element cut) and the rank-colouring bridge, and verifying the final revision cleanly (15/15 MATCH / NON-VACUOUS; NO OBJECTION FOUND). All .lean files, comparator.json, lake-manifest.json, and lean-toolchain in this repository are byte-identical to that final reviewed revision."
+    - "Mechanical: Lean 4 kernel, leanchecker kernel replay, lake comparator, second kernels (con-ron, nanoda), scripts/check_statements.py"
+    - "Independent proof-blind statement check of version 0.1.0 against the pinned upstream file (Gemini 4 Neon, high effort, 2026-12-23): MATCH / NON-VACUOUS (15/15)"
+    - "Independent cross-family blind adversarial review of version 0.1.0 proofs and verification evidence (Gemini 4 Neon, high effort, 2026-12-23): NO OBJECTION FOUND"
+    - "Independent proof-blind statement check of version 0.2.0 against the pinned upstream file (Gemini 4 Neon, high effort, 2026-12-25): MATCH / NON-VACUOUS (19/19)"
+    - "Independent cross-family blind adversarial review of version 0.2.0 proofs, Gate-0 certificate replay, originality audit, and verification evidence (Gemini 4 Neon, high effort, 2026-12-25): NO OBJECTION FOUND"
+  notes: "Four independent model reviews were completed by a model family (Gemini 4 Neon, high effort) other than the one that wrote the Lean code (Z.AI GLM-5.4); none was a human review and none replaces a Lean kernel check. On 2026-12-23 (version 0.1.0, 15 theorems), proof-blind statement checks and blind adversarial reviews led to removing two theorems duplicating an upstream textbook bound and strengthening the cut-lemma refutations and rank-colouring bridge, closing with MATCH / NON-VACUOUS (15/15) and NO OBJECTION FOUND. On 2026-12-25 (version 0.2.0, all 19 theorems), an independent proof-blind statement check (reading only Challenge.lean, comparator.json, metadata, and the vendored/live upstream file) returned MATCH / NON-VACUOUS (19/19), and a separate blind adversarial review (auditing all Lean modules, re-executing the exact-arithmetic certificate verifier on a read-only copy with an exact stdout SHA-256 match, comparing code against Ali Uyar's repository, and verifying all kernel logs) returned NO OBJECTION FOUND on the first pass. Minor non-blocking docstring, prose, and metadata cleanups flagged in the 2026-12-25 reviews were applied before publication with zero non-comment Lean code changes: all 19 compared theorem statements, restated definitions, proof terms, and comparator.json are unchanged from the reviewed snapshot. Supervision by Nicolas Fernando Martini is authorship and maintenance, not an independent review. Independent human mathematician peer review of this work and of the work of Ali Uyar that it adapts is pending."
 
 alignment:
   namespace: "Erdos1183"
@@ -223,5 +224,21 @@ alignment:
       status: "proved"
     - source: "For a rank colouring there is a closed monochromatic family of colour b with exactly H (ranks w b) members"
       lean: "Erdos1183.Upstream.rank_family_attains"
+      module: "Solution"
+      status: "proved"
+    - source: "There is a passing prefix-tree certificate of depth at most 62: a tree whose every branch ends in a leaf certifying a paired size of at least 611/500 per letter (the kernel evaluates the test of each of its 574 subtrees)"
+      lean: "Erdos1183.cert_exists"
+      module: "Solution"
+      status: "proved"
+    - source: "Uniform lower bound for the upstream f: 611 * n ≤ 1000 * f n + 611 * need 62 62 for every n, i.e. f(n) ≥ 611n/1000 − 611 * need 62 62 / 1000"
+      lean: "Erdos1183.Upstream.f_lower_bound"
+      module: "Solution"
+      status: "proved"
+    - source: "The same lower bound over the reals: (611/1000) * n − (611/1000) * (need 62 62) ≤ f n"
+      lean: "Erdos1183.Upstream.f_lower_bound_real"
+      module: "Solution"
+      status: "proved"
+    - source: "The bound in the form 53n/88 − O(1): (53/88) * n − (611/1000) * (need 62 62) ≤ f n"
+      lean: "Erdos1183.Upstream.f_lower_bound_beats_53_88"
       module: "Solution"
       status: "proved"

@@ -1,0 +1,344 @@
+module
+
+public import Erdos1183.CertCore
+
+/-!
+# Certificate chunk 176 of the prefix tree at `611 / 500`
+
+GENERATED FILE - do not edit by hand.  Generated from the exact prefix-tree search.
+
+The subtree of the prefix tree (words starting with the letter `false`) below the word
+`00110100011010` of word length 14: the colour-`false` ranks are the mask `10707` and the
+colour-`true` ranks the mask `5676`.  It has 206 leaves, 205 nodes and depth 27.  The
+theorem is the certificate test of this chunk at its node, evaluated by the kernel.
+-/
+
+@[expose] public section
+
+namespace Erdos1183.CertChunks
+
+open Recipe Cert
+
+/-- Chunk 176: the subtree below the word `00110100011010`. -/
+public def chunk176 : Cert :=
+    (node (node
+    (leaf (double 7 (join 1 chain (join 3 chain (join 2 chain (double 1 chain))))) chain) (node
+    (node (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (double 1 (double 1 chain))))))) chain)
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (double 3 (double 3 (double 3 chain))))))) chain)
+    (node
+    (leaf (join 1 chain (double 5 (double 5 chain))) (join 2 chain (join 1 chain (join 2 chain (double 5 (double 5 chain))))))
+    (node (node (node
+    (leaf (double 7 (join 1 chain (join 15 (double 5 (double 5 chain)) chain))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (double 1 chain))))))))))
+    (node
+    (leaf (double 7 (join 1 chain (join 15 (double 5 (double 5 chain)) chain))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) chain))))))))))
+    (leaf (double 7 (join 1 chain (double 5 (double 5 chain)))) (join 2 chain (join 1 chain (join 2 chain (double 5 (double 5 (double 5 chain)))))))))
+    (node (node (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (double 1 (double 1 chain)))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) chain))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (double 1 chain))))))))) (join 2 chain (join 1 chain (double 6 (double 6 (double 6 chain)))))))
+    (node (node (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (join 2 chain (double 1 (double 1 chain)))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) chain))))))))))
+    (node (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (double 2 (double 2 (double 2 chain)))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) chain))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (join 6 (double 2 (double 2 chain)) chain)))))))))) (join 2 chain (double 7 (join 1 chain (join 2 chain (double 7 (double 7 chain))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (double 2 (double 2 (double 2 chain)))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) chain))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (double 2 (double 2 chain))))))))))) (join 2 chain (double 7 (join 1 chain (join 2 chain (double 7 (double 7 chain)))))))))
+    (node (node (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (double 1 (double 1 chain)))))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) chain))))))))))
+    (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (double 1 (double 4 (double 4 chain))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) chain))))))))))
+    (node (node
+    (leaf (double 7 (join 1 chain (join 3 chain (double 7 (double 7 (double 7 chain)))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) chain))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (double 2 (double 2 chain)))))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) (join 2 chain (join 3 chain (join 4 chain (join 1 chain (join 4 chain (double 2 chain)))))))))))))))))
+    (node
+    (leaf (double 7 (join 1 chain (join 3 chain (double 7 (double 7 (double 7 chain)))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) chain))))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (double 4 (double 4 chain)))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) (join 2 chain (join 3 chain (join 4 chain (join 1 chain (join 4 chain (join 2 chain (double 1 chain)))))))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (double 4 (double 4 chain)))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) (join 2 chain (join 3 chain (join 4 chain (join 1 chain (join 4 chain (join 2 chain (double 1 (double 1 chain))))))))))))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (double 5 (join 2 chain (join 3 chain (double 1 chain))))))))))) (join 2 chain (join 1 chain (double 16 (join 2 chain (double 5 (double 5 chain)))))))))
+    (node (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (double 1 (double 4 (double 4 chain))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 11 chain))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (double 4 (double 4 chain)))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 11 (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 1 chain (double 3 chain)))))))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 9 (double 3 chain) (double 5 (double 5 (double 5 chain)))))))) (join 2 chain (join 1 chain (double 16 (join 2 chain (double 5 (double 5 chain)))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (join 2 chain (join 2 (double 1 chain) (double 3 (double 3 chain))))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 11 (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 1 chain (double 3 chain))))))))))))
+    (node
+    (leaf (double 7 (join 1 chain (join 3 chain (double 7 (double 7 (double 7 chain)))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 28 (double 11 (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 1 chain (double 3 chain))))))) chain))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (double 11 (join 2 chain (join 1 chain (join 2 chain (join 2 (double 1 chain) chain)))))))))) (join 2 chain (join 1 chain (join 33 (double 16 (join 2 chain (double 5 (double 5 chain)))) (double 1 (double 1 chain))))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (double 4 (double 4 chain)))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) (join 2 chain (join 3 chain (double 4 chain)))))))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 9 (double 3 chain) (double 5 (double 5 (double 5 chain)))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 25 (double 11 chain) (double 1 chain)))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (join 2 chain (join 2 (double 1 chain) chain))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 25 (double 11 chain) (double 1 (double 1 chain))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (join 2 chain (join 2 (double 1 chain) chain))))))))))) (join 2 chain (double 7 (join 1 chain (join 2 chain (double 7 (double 7 chain))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (join 2 chain (double 1 chain))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 11 (join 1 chain (join 2 chain (join 3 chain (join 4 chain (double 1 chain))))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (double 3 chain)))))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (double 3 (double 3 chain))))))))
+    (node (node (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (join 4 (double 2 chain) (double 1 (double 1 chain)))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) chain))))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (double 2 (double 2 (double 2 chain)))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) chain))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (double 2 (double 2 chain))))))))))) (join 2 chain (double 7 (join 1 chain (join 2 chain (double 7 (double 7 chain)))))))))
+    (node (node
+    (leaf (double 8 (double 8 (join 16 (double 8 chain) chain))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) (double 5 chain)))))))))))
+    (leaf (double 8 (double 8 (double 8 chain))) (join 2 chain (double 7 (join 1 chain (join 2 chain (double 7 (double 7 chain))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (double 3 (join 2 chain (double 3 chain)))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) (join 10 (double 5 chain) chain)))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (join 4 (double 2 chain) chain)))))))))) (join 2 chain (double 7 (join 1 chain (join 2 chain (double 7 (double 7 chain))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (double 2 chain)))))))))) (join 2 chain (double 7 (join 1 chain (join 2 chain (join 14 (double 7 chain) (double 2 chain))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (double 3 chain)))))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (double 3 (double 3 chain)))))))
+    (node (node (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 1 (double 1 chain))))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (join 9 (double 3 (double 3 chain)) chain))))))
+    (node (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 9 (double 3 chain) (double 5 (double 5 (double 5 chain)))))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (join 9 (double 3 (double 3 chain)) chain))))))
+    (node
+    (leaf (double 7 (join 1 chain (join 3 chain (double 7 (double 7 chain))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (join 9 (double 3 (double 3 chain)) chain))))))
+    (node
+    (leaf (double 7 (join 1 chain (join 3 chain (double 7 (double 7 (double 7 chain)))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (join 9 (double 3 (double 3 chain)) chain))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 2 (double 1 chain) chain)))))))))))) (join 2 chain (join 1 chain (double 9 (double 9 (join 7 chain (join 2 chain (join 7 chain (double 1 chain))))))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 9 (double 3 chain) (double 5 (double 5 (double 5 chain)))))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (join 9 (double 3 (double 3 chain)) chain))))))
+    (node
+    (leaf (double 7 (join 1 chain (join 3 chain (double 7 (double 7 chain))))) (join 2 chain (double 7 (join 1 chain (join 2 chain (join 14 (double 7 chain) (join 4 (double 2 chain) chain)))))))
+    (node
+    (leaf (double 7 (join 1 chain (join 3 chain (double 7 (double 7 (double 7 chain)))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (double 8 (join 3 chain (join 5 chain (join 1 chain (join 5 chain (join 2 chain (double 1 chain))))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 2 (double 1 chain) chain)))))))))))) (join 2 chain (join 1 chain (double 9 (double 9 (join 7 chain (join 2 chain (join 7 chain (double 1 chain)))))))))))))
+    (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 9 (double 3 chain) (double 5 (double 5 (double 5 chain)))))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (join 9 (double 3 (double 3 chain)) chain))))))
+    (node
+    (leaf (double 7 (join 1 chain (join 3 chain (double 7 (double 7 chain))))) (join 2 chain (double 7 (join 1 chain (join 2 chain (join 14 (double 7 chain) (join 4 (double 2 chain) chain)))))))
+    (node
+    (leaf (double 7 (join 1 chain (join 3 chain (double 7 (double 7 (double 7 chain)))))) (join 2 chain (join 35 (double 7 (join 1 chain (join 2 chain (join 14 (double 7 chain) (join 4 (double 2 chain) chain))))) chain)))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 2 (double 1 chain) chain)))))))))))) (join 2 chain (join 1 chain (double 9 (double 9 (join 7 chain (join 2 chain (join 7 chain (double 1 chain))))))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 9 (double 3 chain) (double 5 (double 5 (double 5 chain)))))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (join 9 (double 3 (double 3 chain)) (join 1 chain (join 4 chain (double 1 chain)))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 1 chain)))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (join 9 (double 3 (double 3 chain)) (join 1 chain (join 4 chain (double 1 (double 1 chain))))))))))))))
+    (leaf (double 7 (join 1 chain (join 3 chain (join 2 chain (join 1 chain (join 4 chain (double 7 chain))))))) (join 2 chain (double 7 (join 1 chain (join 2 chain (join 14 (double 7 chain) (join 4 (double 2 chain) chain))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) chain)))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (double 3 (double 3 (double 3 chain)))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) chain)))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) (join 2 chain (join 3 chain (join 2 chain (double 1 (double 1 chain)))))))))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) chain)))))) (join 2 chain (join 1 chain (double 6 (double 6 (double 6 chain))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) chain)))))) (join 2 chain (join 1 chain (join 2 chain (double 5 (double 5 (double 5 chain))))))))
+    (node (node (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 3 chain (double 1 (double 1 chain)))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) chain))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 3 chain (double 1 chain))))))))) (join 2 chain (join 1 chain (join 2 chain (double 5 (join 10 (double 5 chain) (double 4 chain))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (double 4 (join 1 chain (double 4 chain))))))))) (join 2 chain (join 1 chain (double 6 (double 6 (double 6 chain)))))))
+    (node (node (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 3 chain (join 2 chain (double 1 (double 1 chain))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (double 3 chain))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 3 chain (double 2 (double 2 chain)))))))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (join 6 (double 3 chain) chain))))))
+    (node (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 9 (double 3 chain) (double 5 (join 10 (double 5 chain) (double 1 chain)))))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (join 6 (double 3 chain) chain))))))
+    (node (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 9 (double 3 chain) (double 5 (double 5 (double 5 chain)))))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (join 6 (double 3 chain) chain))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (double 3 chain))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 11 (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 1 chain (double 3 chain)))))))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 9 (double 3 chain) (double 5 (double 5 (double 5 chain)))))))) (join 2 chain (join 1 chain (join 2 chain (double 5 (join 10 (double 5 chain) (join 4 chain (join 2 chain (double 5 chain)))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (double 3 (double 3 chain)))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 11 (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 1 chain (double 3 chain))))))))))))
+    (node
+    (leaf (double 7 (join 1 chain (join 3 chain (double 7 (double 7 (double 7 chain)))))) (join 2 chain (join 1 chain (join 2 chain (join 31 (double 5 (join 10 (double 5 chain) (join 4 chain (join 2 chain (double 5 chain))))) (double 1 chain))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) chain)))))))))) (join 2 chain (join 1 chain (join 2 chain (join 31 (double 5 (join 10 (double 5 chain) (join 4 chain (join 2 chain (double 5 chain))))) (double 1 (double 1 chain)))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) chain)))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 11 (join 1 chain (join 2 chain (join 3 chain (double 4 chain))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) chain)))))))))) (join 2 chain (double 7 (join 1 chain (join 2 chain (double 7 (double 7 chain))))))))
+    (node (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 4 chain (double 1 chain)))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 11 (join 1 chain (join 2 chain (join 3 chain (join 4 chain (double 1 chain)))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) chain)))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 11 (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) chain))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) chain)))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 11 (join 1 chain (join 2 chain (join 3 chain (join 4 chain (join 2 (double 1 chain) chain))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (join 3 chain (join 2 chain (double 1 chain)))))))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (join 6 (double 3 chain) (join 4 chain (double 1 (double 1 chain)))))))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (double 3 chain)))))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (double 3 chain))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (double 3 (double 3 chain))))))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (join 9 (double 3 chain) chain))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 9 (double 3 chain) (double 5 (double 5 chain))))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (join 9 (double 3 chain) (double 1 chain)))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) chain)))))) (join 2 chain (join 1 chain (join 2 chain (join 15 (double 5 (double 5 chain)) (double 3 (double 3 (double 3 chain))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) chain)))))) (join 2 chain (join 1 chain (join 2 chain (double 5 (join 10 (double 5 chain) (join 4 chain (double 2 chain)))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) (join 4 chain (double 3 chain)))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (double 1 (join 1 chain (double 3 chain))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) chain)))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (double 1 (join 1 chain (join 6 (double 3 chain) chain)))))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (join 2 (double 1 chain) chain)))))) (join 2 chain (join 1 chain (join 2 chain (double 5 (double 5 (double 5 chain))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) (double 1 chain)))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 chain (double 1 (double 1 chain)))))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (double 3 chain))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 3 (double 3 chain))))))))
+    (node (node (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 1 chain (join 4 (double 2 chain) (double 1 (double 1 chain)))))))))) chain)
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 1 chain (double 2 (double 2 (double 2 chain)))))))))) chain)
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 1 chain (double 2 (double 2 chain))))))))) (join 2 chain (double 7 (join 1 chain (join 2 chain (double 5 chain))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (double 3 (double 5 chain)))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (double 5 chain)))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (double 3 (join 3 chain (join 2 chain (double 3 chain)))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 10 (double 5 chain) chain)))))))
+    (leaf (join 1 chain (double 5 (join 12 (double 5 chain) chain))) (join 2 chain (join 1 chain (join 2 chain (double 5 (double 5 chain)))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 1 chain (double 2 (double 2 chain))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (double 2 chain)))))))))
+    (node
+    (leaf (join 1 chain (double 5 (double 5 chain))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 4 (double 2 chain) chain)))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 1 chain (double 2 chain)))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (double 2 (double 2 chain)))))))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (double 3 chain))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 3 (double 3 chain)))))))
+    (node (node
+    (leaf (join 1 chain (double 5 (double 5 (double 5 chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 9 (double 3 (double 3 chain)) chain))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 8 (double 3 chain) chain))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 3 (double 3 (double 3 chain)))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (double 3 chain))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 chain (double 1 (double 1 chain)))))))))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (double 3 (double 3 chain)))))) chain)
+    (node (node (node (node
+    (leaf (join 18 (double 7 chain) (double 1 (double 1 chain))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (double 1 chain)))))))))
+    (node (node (node (node
+    (leaf (join 18 (double 7 chain) (join 2 (double 1 chain) (join 2 chain (double 1 (double 1 chain))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) chain)))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 1 chain (double 4 (join 4 chain (double 1 chain)))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) (double 4 chain)))))))))))
+    (node (node
+    (leaf (double 6 (join 1 chain (double 6 (double 6 chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) chain)))))))))
+    (node (node (node
+    (leaf (join 18 (double 7 chain) (join 2 (double 1 chain) (join 2 chain (join 1 chain (double 2 (double 2 chain)))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) chain)))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (double 5 (double 5 (join 10 (double 5 chain) chain))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) chain)))))))))
+    (node
+    (leaf (double 6 (join 1 chain (double 6 (double 6 (double 6 chain))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) chain)))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (double 5 (join 1 chain (join 4 chain (join 4 (double 2 chain) chain)))))))))) (join 2 chain (double 7 (double 7 (join 1 chain (double 7 chain)))))))))
+    (node
+    (leaf (join 18 (double 7 chain) (join 2 (double 1 chain) (join 2 chain (join 1 chain (double 2 (double 2 chain)))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) (join 4 chain (join 3 chain (double 2 chain))))))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (double 5 (join 1 chain (join 4 chain (join 4 (double 2 chain) chain)))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) (join 4 chain (join 3 chain (join 4 (double 2 chain) chain))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (double 5 (join 1 chain (join 4 chain (double 2 chain)))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) (join 4 chain (join 3 chain (double 2 (double 2 chain))))))))))))))))
+    (leaf (join 18 (double 7 chain) (join 1 chain (double 3 chain))) (join 2 chain (join 1 chain (double 6 (double 6 (double 6 chain))))))))
+    (node
+    (leaf (double 6 (double 7 (join 1 chain (double 6 chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) chain)))))))))
+    (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (double 5 (double 5 (double 5 chain))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) (join 4 chain (join 3 chain (double 1 chain))))))))))))
+    (node (node (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 14 (double 5 (join 1 chain (double 4 chain))) (join 2 chain (double 1 (double 1 chain)))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) (join 4 chain (join 3 chain (join 2 (double 1 chain) chain))))))))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 14 (double 5 (join 1 chain (double 4 chain))) (double 2 (double 2 chain))))))))) (join 2 chain (double 7 (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 7 chain (double 4 chain)))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 14 (double 5 (join 1 chain (double 4 chain))) (join 2 chain (double 1 chain))))))))) (join 2 chain (double 7 (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 7 chain (join 8 (double 4 chain) chain)))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 14 (double 5 (join 1 chain (double 4 chain))) chain))))))) (join 2 chain (double 7 (double 7 (join 1 chain (double 7 chain)))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 14 (double 5 (join 1 chain (double 4 chain))) chain))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) (join 4 chain (join 3 chain (double 2 (double 2 chain))))))))))))))
+    (node (node (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 14 (double 5 (join 1 chain (double 4 chain))) (join 3 chain (double 1 (double 1 chain)))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) (join 4 chain (join 3 chain (join 2 (double 1 chain) chain))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 1 chain (join 17 (double 4 (join 4 chain (join 1 chain (double 4 chain)))) chain)))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) (double 4 (double 4 (double 4 chain)))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 1 chain (double 4 (join 4 chain (join 1 chain (double 4 chain))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) (double 4 (double 4 chain))))))))))))
+    (node (node (node
+    (leaf (double 7 (join 1 chain (join 3 chain (double 7 (join 2 chain (double 7 chain)))))) (join 2 chain (double 7 (double 7 (join 1 chain (double 7 chain))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 14 (double 5 (join 1 chain (double 4 chain))) (double 3 chain)))))))) (join 2 chain (join 29 (double 7 (double 7 (join 1 chain (double 7 chain)))) chain)))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 14 (double 5 (join 1 chain (double 4 chain))) chain))))))) (join 2 chain (double 7 (double 7 (join 1 chain (join 14 (double 7 chain) chain))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 14 (double 5 (join 1 chain (double 4 chain))) chain))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) (double 4 (double 4 (double 4 chain)))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 14 (double 5 (join 1 chain (double 4 chain))) chain))))))) (join 2 chain (double 7 (join 22 (double 7 (join 1 chain (double 7 chain))) chain))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (double 5 (join 1 chain (double 4 chain))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) (double 4 (join 4 chain (join 3 chain (double 1 chain))))))))))))))))
+    (leaf (join 18 (double 7 chain) (join 2 (double 1 chain) chain)) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) (join 4 chain (join 3 chain (double 1 (double 1 chain)))))))))))))))))
+    (node
+    (leaf (join 18 (double 7 chain) (double 2 (double 2 chain))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) chain)))))))))
+    (leaf (join 18 (double 7 chain) (join 2 (double 1 chain) chain)) (join 2 chain (double 1 (double 7 (double 7 chain)))))))
+    (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (double 5 (double 5 chain)))))) (join 2 chain (join 1 chain (double 6 (double 6 chain)))))
+    (node
+    (leaf (double 6 (join 1 chain (double 6 chain))) (join 2 chain (join 1 chain (join 19 (double 6 (double 6 chain)) chain))))
+    (node
+    (leaf (double 6 (double 7 (join 1 chain (double 6 chain)))) (join 2 chain (join 1 chain (join 19 (double 6 (double 6 chain)) chain))))
+    (leaf (join 18 (double 7 chain) (join 2 (double 1 chain) chain)) (join 2 chain (join 1 chain (join 19 (double 6 (double 6 chain)) (join 2 chain (double 1 chain)))))))))
+    (leaf (join 18 (double 7 chain) (double 1 chain)) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 1 (double 6 chain))))))))))
+    (node (node (node (node
+    (leaf (join 18 (double 7 chain) (join 1 chain (join 2 chain (double 1 (double 1 chain))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) chain)))))))))
+    (node
+    (leaf (join 18 (double 7 chain) (join 1 chain (double 2 (double 2 chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (double 4 (double 4 chain)))))))))
+    (leaf (join 18 (double 7 chain) (join 1 chain (join 2 chain (double 1 chain)))) (join 2 chain (join 1 chain (join 2 chain (double 5 (double 5 (double 5 chain)))))))))
+    (node (node
+    (leaf (join 1 chain (double 3 (join 17 (double 7 chain) chain))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) (double 3 chain))))))))))
+    (leaf (join 1 chain (double 3 (join 17 (double 7 chain) chain))) (join 2 chain (join 1 chain (join 2 chain (double 5 (double 5 (double 5 chain))))))))
+    (leaf (join 1 chain (double 3 (join 17 (double 7 chain) chain))) (join 2 chain (double 1 (double 7 (double 7 chain)))))))
+    (node
+    (leaf (join 18 (double 7 chain) (join 1 chain (double 2 chain))) (join 2 chain (join 1 chain (join 2 chain (double 5 (double 5 chain))))))
+    (node (node
+    (leaf (double 6 (join 1 chain (double 6 (double 6 chain)))) (join 2 chain (join 1 chain (join 2 chain (join 17 (double 5 (double 5 chain)) chain)))))
+    (leaf (join 1 chain (double 3 (join 17 (double 7 chain) chain))) (join 2 chain (join 1 chain (join 2 chain (double 5 (double 5 chain)))))))
+    (leaf (join 18 (double 7 chain) chain) (join 2 chain (double 7 (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 5 chain (double 1 chain))))))))))))
+    (node (node (node (node
+    (leaf (join 18 (double 7 chain) (join 1 chain (join 3 chain (double 1 (double 1 chain))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) chain)))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (double 5 (double 5 chain)))))) (join 2 chain (join 1 chain (join 2 chain (double 5 (double 5 (double 5 chain))))))))
+    (node (node (node (node
+    (leaf (join 25 (double 6 (join 1 chain (double 6 (double 6 chain)))) (double 1 (double 1 chain))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 1 chain (double 4 chain))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 1 chain (double 4 (double 4 chain))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (double 4 (double 4 (double 4 chain)))))))))))
+    (leaf (join 25 (double 6 (join 1 chain (double 6 (double 6 chain)))) chain) (join 2 chain (join 1 chain (double 6 (double 6 (double 6 chain)))))))
+    (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (double 5 (double 5 (double 5 chain))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 1 chain (join 8 (double 4 chain) chain))))))))))
+    (leaf (join 25 (double 6 (join 1 chain (double 6 (double 6 chain)))) chain) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (double 4 (double 4 (double 4 chain)))))))))))
+    (leaf (double 6 (join 1 chain (double 6 (double 6 chain)))) (join 2 chain (join 1 chain (double 6 (double 6 (double 6 chain))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 1 chain (double 4 chain)))))))) (join 2 chain (join 1 chain (join 2 chain (double 5 (double 5 (double 5 chain)))))))))
+    (node (node (node (node
+    (leaf (join 18 (double 7 chain) (join 1 chain (join 3 chain (join 2 chain (double 1 (double 1 chain)))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) chain)))))))))
+    (leaf (join 25 (double 6 (join 1 chain (double 6 (double 6 chain)))) chain) (join 2 chain (join 1 chain (double 6 (double 6 (double 6 chain)))))))
+    (leaf (double 6 (join 1 chain (double 6 (double 6 chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) (double 3 (double 3 chain))))))))))))
+    (leaf (join 18 (double 7 chain) chain) (join 2 chain (join 1 chain (join 2 chain (double 5 (double 5 (double 5 chain))))))))
+    (node
+    (leaf (double 6 (join 1 chain (double 6 (double 6 chain)))) (join 2 chain (double 1 (double 7 (double 7 chain)))))
+    (leaf (join 18 (double 7 chain) chain) (join 2 chain (join 1 chain (join 2 chain (double 5 (double 5 (double 5 chain))))))))))
+    (leaf (join 18 (double 7 chain) chain) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (double 5 (join 2 chain (join 3 chain (double 1 chain)))))))))))))
+    (node (leaf (double 7 chain) (join 2 chain (double 7 chain))) (node
+    (leaf (double 7 chain) (join 2 chain (join 17 (double 7 chain) chain)))
+    (leaf (double 7 chain) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (double 4 (join 3 chain (double 1 chain)))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (join 3 chain (double 1 (double 1 chain))))))))))))))
+    (node
+    (leaf (double 7 (join 1 chain (join 3 chain (double 2 chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (double 2 chain)))))))
+    (node (node (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 3 chain (double 1 (double 1 chain))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 4 (double 2 chain) chain)))))))
+    (node (node
+    (leaf (join 1 chain (double 5 (double 5 chain))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 4 (double 2 chain) chain)))))))
+    (node
+    (leaf (join 1 chain (join 3 chain (double 2 (join 2 chain (join 10 (double 5 chain) (double 2 chain)))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 4 (double 2 chain) chain)))))))
+    (node
+    (leaf (double 7 (join 1 chain (double 5 (double 5 chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 4 (double 2 chain) chain)))))))
+    (node (node (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) (join 2 chain (join 4 chain (double 1 (double 1 chain)))))))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 4 (double 2 chain) (join 1 chain (join 4 chain (join 2 chain (double 1 chain)))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) (join 2 chain (join 4 chain (double 1 chain))))))))))) (join 2 chain (join 1 chain (double 6 (double 6 (double 6 chain)))))))
+    (node
+    (leaf (double 7 (join 1 chain (join 3 chain (double 2 (double 7 chain))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 4 (double 2 chain) (join 1 chain (join 4 chain (join 2 chain (join 2 (double 1 chain) chain)))))))))))
+    (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (double 4 (join 3 chain (join 8 (double 4 chain) chain))))))))) (join 2 chain (join 1 chain (double 6 (double 6 (double 6 chain))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (double 4 (join 3 chain (double 4 chain))))))))) (join 2 chain (join 1 chain (double 6 (join 18 (double 6 (double 6 chain)) chain))))))
+    (node (node
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) (join 2 chain (double 5 chain)))))))))) (join 2 chain (join 1 chain (double 6 (join 18 (double 6 (double 6 chain)) chain)))))
+    (node
+    (leaf (double 7 (join 1 chain (join 3 chain (double 7 chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 4 (double 2 chain) (join 1 chain (double 4 (double 4 chain))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) chain)))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 4 (double 2 chain) (join 1 chain (double 4 (double 4 chain))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) chain)))))))) (join 2 chain (join 1 chain (double 6 (join 18 (double 6 (double 6 chain)) (double 1 chain))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) chain)))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 4 (double 2 chain) (join 1 chain (join 4 chain (double 2 (double 2 chain))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 3 chain (join 2 (double 1 chain) chain)))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 4 (double 2 chain) (join 1 chain (join 4 chain (join 2 chain (double 1 (double 1 chain))))))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 3 chain (double 1 chain)))))))) (join 2 chain (join 1 chain (join 2 chain (double 5 (double 5 chain))))))))
+    (node (node (node
+    (leaf (join 1 chain (double 5 (double 5 (double 5 chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 3 (double 3 chain)))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (double 3 chain))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 3 (double 3 (double 3 chain)))))))))
+    (node
+    (leaf (join 1 chain (double 5 (double 5 (double 5 chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 9 (double 3 (double 3 chain)) chain))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 3 (double 3 (double 3 chain))))))))))
+    (node (node
+    (leaf (join 1 chain (double 5 (double 5 (double 5 chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 9 (double 3 (double 3 chain)) chain))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 3 (double 3 (double 3 chain)))))))))
+    (node
+    (leaf (join 1 chain (double 5 (double 5 (double 5 chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 9 (double 3 (double 3 chain)) (double 1 chain)))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 3 (double 3 (double 3 chain))))))))))))
+    (node (node (node
+    (leaf (join 1 chain (join 17 (double 5 (double 5 chain)) (double 1 chain))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 4 (double 2 chain) chain)))))))
+    (leaf (join 1 chain (join 17 (double 5 (double 5 chain)) chain)) (join 2 chain (join 1 chain (join 2 chain (double 5 chain))))))
+    (leaf (join 1 chain (double 5 (double 5 chain))) (join 2 chain (join 1 chain (join 2 chain (double 5 (join 4 chain (join 1 chain (double 2 chain)))))))))
+    (node (node (node
+    (leaf (join 1 chain (double 5 (double 5 (double 5 chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 2 chain (double 3 chain))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (join 6 (double 3 chain) chain))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 3 (double 3 (double 3 chain)))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) (join 3 chain (join 2 chain (double 3 chain))))))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 3 (double 3 chain))))))))
+    (node (node
+    (leaf (join 1 chain (double 5 (double 5 (double 5 chain)))) (join 2 chain (join 1 chain (join 2 chain (double 5 (join 4 chain (join 1 chain (double 2 chain))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (double 3 (double 3 (double 3 chain)))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (join 4 (double 2 chain) (join 1 chain (join 2 chain (double 1 (double 1 chain)))))))))))))))
+    (leaf (join 1 chain (join 3 chain (join 2 chain (join 2 (double 1 chain) chain)))) (join 2 chain (join 1 chain (join 2 chain (join 4 chain (join 1 chain (double 2 (double 2 chain)))))))))))
+
+/-- **Chunk 176 passes the certificate test** at its node (word length 14, masks 10707 and
+5676); kernel-evaluated. -/
+theorem chunk176_ok : ok 14 10707 5676 chunk176 = true := by decide +kernel
+
+/-- The depth of chunk 176: the longest branch below the root of the chunk has 27 inner node(s);
+kernel-evaluated, a linear computation inside this chunk. -/
+theorem chunk176_depth : depth chunk176 = 27 := by decide +kernel
+
+end Erdos1183.CertChunks

@@ -38,24 +38,12 @@ UPSTREAM_DEFS = [  # (name, module file, Challenge namespace)
     ("F", "Erdos1183/Upstream.lean"),
 ]
 
-# (public name, backing `*_thm` name, module file)
-COMPARED = [
-    ("ub_main", "ub_main_thm", "Erdos1183/Main.lean"),
-    ("H_le_ub", "H_le_ub_thm", "Erdos1183/Extremal.lean"),
-    ("ub_eq_two_pow", "ub_eq_two_pow_thm", "Erdos1183/Extremal.lean"),
-    ("ub_ap", "ub_ap_thm", "Erdos1183/Extremal.lean"),
-    ("H_ap", "H_ap_thm", "Erdos1183/Extremal.lean"),
-    ("H_cube4", "H_cube4_thm", "Erdos1183/Cut.lean"),
-    ("cut_single_false", "cut_single_false_thm", "Erdos1183/Cut.lean"),
-    ("subadditive_false", "subadditive_false_thm", "Erdos1183/Cut.lean"),
-    ("cut_band_false", "cut_band_false_thm", "Erdos1183/Cut.lean"),
-    ("lemma_PF", "lemma_PF_thm", "Erdos1183/Product.lean"),
-    ("lemma_PF_H", "lemma_PF_H_thm", "Erdos1183/Product.lean"),
-    ("x2_doubling", "x2_doubling_thm", "Erdos1183/Doubling.lean"),
-    ("f_le_H_max", "f_le_H_max_thm", "Erdos1183/Upstream.lean"),
-    ("f_le_ranks", "f_le_ranks_thm", "Erdos1183/Upstream.lean"),
-    ("rank_family_attains", "rank_family_attains_thm", "Erdos1183/Upstream.lean"),
-]
+# (public name, backing `*_thm` name, module file, namespace): the single table of
+# scripts/gen_challenge.py, which generates Challenge.lean, Solution.lean and comparator.json from it
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from gen_challenge import COMPARED as _COMPARED  # noqa: E402
+
+COMPARED = [(pub, thm, rel, ns) for pub, thm, rel, ns, _doc in _COMPARED]
 
 # upstream definitions restated in Challenge.lean (the union-only function `F` is not)
 UPSTREAM_IN_CHALLENGE = {"IsMonochromatic", "f"}
@@ -150,20 +138,20 @@ def check_all(ov: dict[str, str] | None = None) -> list[str]:
                 errors.append(f"{dname} is restated in Challenge.lean although no compared statement uses it")
         except ValueError as exc:
             errors.append(str(exc))
-    for pub, thm, rel in COMPARED:
+    for _pub, _thm, rel, _ns in COMPARED:
         if re.search(r"(?m)^theorem erdos_", read(rel)):
             errors.append(f"{rel} restates an upstream theorem")
     # every definition of Challenge.lean is used by a compared statement or by one that is
     for dname, rel in CHALLENGE_DEFS:
         used = any(re.search(r"(?<![A-Za-z0-9_'])" + re.escape(dname) + r"(?![A-Za-z0-9_'])", extract_stmt(chal, pub))
-                   for pub, _, _ in COMPARED) or any(
+                   for pub, _, _, _ in COMPARED) or any(
             re.search(r"(?<![A-Za-z0-9_'])" + re.escape(dname) + r"(?![A-Za-z0-9_'])", extract_def(chal, other))
             for other, _ in CHALLENGE_DEFS if other != dname)
         if not used:
             errors.append(f"definition {dname} is restated in Challenge.lean but used by no statement or definition there")
 
     # 3. compared theorems: one statement in Challenge, Solution and the backing theorem
-    for pub, thm, rel in COMPARED:
+    for pub, thm, rel, _ns in COMPARED:
         try:
             s_mod = extract_stmt(read(rel), thm)
             s_ch = extract_stmt(chal, pub)
@@ -184,9 +172,7 @@ def check_all(ov: dict[str, str] | None = None) -> list[str]:
             errors.append(str(exc))
 
     # 5. comparator.json
-    expected_names = [
-        "Erdos1183.Upstream." + pub if rel == "Erdos1183/Upstream.lean" else "Erdos1183." + pub
-        for pub, _, rel in COMPARED]
+    expected_names = [ns + "." + pub for pub, _, _, ns in COMPARED]
     if comp.get("theorem_names") != expected_names:
         errors.append("comparator.json theorem_names is not the compared theorem list")
     if sorted(comp.get("permitted_axioms", [])) != sorted(AXIOMS):
@@ -195,7 +181,7 @@ def check_all(ov: dict[str, str] | None = None) -> list[str]:
         errors.append("comparator.json module names are wrong")
 
     # 6. the public names are not declared in the proof modules (they live in Solution.lean only)
-    for pub, _, rel in COMPARED:
+    for pub, _, rel, _ns in COMPARED:
         if re.search(r"(?m)^theorem " + re.escape(pub) + r"(?:\.\{[^}]*\})?\b", read(rel)):
             errors.append(f"public name {pub} is already declared in {rel}")
     return errors

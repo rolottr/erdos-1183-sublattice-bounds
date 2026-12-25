@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "Erdős Problem #1183: Union/Intersection-Closed Families with Prescribed Member Sizes — Birkhoff Upper Bound UB_M, Exactness, Cut-Lemma Refutations, Product-Layer Lower Bound, and Rank-Colouring Bridge (Lean 4)"
+title: "Erdős Problem #1183: Union/Intersection-Closed Families with Prescribed Member Sizes — Upper Bounds H(T) ≤ UB(T) and Uniform Lower Bound f(n) ≥ 611n/1000 − O(1) (Lean 4)"
 type: software
-version: "0.1.0"
-date-released: "2026-12-24"
+version: "0.2.0"
+date-released: "2026-12-25"
 license: "Apache-2.0"
 repository-code: "https://github.com/rolottr/erdos-1183-sublattice-bounds"
 authors:
@@ -12,20 +12,23 @@ authors:
     email: "nmartini.dev@gmail.com"
     alias: "rolottr"
 abstract: >-
-  Lean 4 (Lean and Mathlib v4.37.0, module system) formalization of the extremal theory of
-  H(T) — the maximum cardinality of a finite family of sets closed under unions and intersections
-  whose member cardinalities all lie in a finite set T of natural numbers — and its bridge to
-  the Erdős Problem #1183 function f(n). Proved with zero sorry outside Challenge.lean, zero
-  admit, zero native_decide, and standard axioms only (propext, Classical.choice, Quot.sound):
-  (1) the complete maximal-antichain upper bound |F| <= UB(T) and H(T) <= UB(T) for every finite
-  size set T via a set-level Birkhoff representation, maximal join-irreducibles, fibre partition,
-  induction on |T|, and complement reflection; (2) exactness UB(T) = 2^(max T) on full cubes and
-  UB(ap a d n) = H(ap a d n) = 2^n on arithmetic progressions; (3) H({0,1,2,3}) = 8 refuting the
-  naive top-element single-weight cut lemma, subadditivity over separated bands, and the band
-  cut lemma; (4) Lemma PF (product-layer multi-scale lower bound 2^c0 * |TAIL| <= H(T)); (5) the
-  x2 doubling construction 9 * 2^(L - 1) <= H(td3 L) for L >= 2; and (6) the bridges from the
-  upstream function f(n) to H on arbitrary 2-colourings and on rank colourings. The upstream
-  conjecture erdos_1183.parts.i (estimating f(n)) remains open and is not claimed here.
+  Lean 4 (Lean and Mathlib v4.37.0, module system) formalization for Erdős Problem #1183
+  comprising 19 compared theorems with zero sorry outside Challenge.lean, zero admit, zero
+  native_decide, and standard axioms only (propext, Classical.choice, Quot.sound). Part A
+  (15 theorems from v0.1.0, registered as PALOMAR-2026-12-24-000275 v1) develops the extremal
+  theory of H(T) — the maximum cardinality of a finite union/intersection-closed family with
+  member cardinalities in T — and its bridge to the upstream function f(n): the complete
+  maximal-antichain upper bound |F| <= UB(T) and H(T) <= UB(T) via a set-level Birkhoff
+  representation, exactness on full cubes and arithmetic progressions, H({0,1,2,3}) = 8
+  refuting three naive cut lemmas, Lemma PF (product-layer lower bound), the x2 doubling
+  construction, and the rank-colouring bridge. Part B (4 new theorems in v0.2.0) proves the
+  uniform lower bound 611 * n <= 1000 * f n + 611 * need 62 62 for every n, i.e.
+  f(n) >= 611n/1000 - O(1) (over N, over R, and in the 53n/88 - O(1) form), adapting the
+  rank-word and single-colour recipe framework of Ali Uyar (doi:10.5281/zenodo.25228116,
+  53n/88 - O(1)) with original Lean 4 code, a 574-module kernel-verified prefix-tree
+  certificate at paired ratio 611/500 (83,665 leaves, depth 62), a self-contained finite
+  hypergraph Ramsey theorem, and a rounds transfer lemma with total merge loss <= 1 per round.
+  The upstream conjecture erdos_1183.parts.i remains open and is not claimed here.
 keywords:
   - Erdős problems
   - Erdős #1183
@@ -33,5 +36,6 @@ keywords:
   - Mathlib
   - distributive lattices
   - Birkhoff representation
+  - Ramsey theory
   - extremal combinatorics
   - formal verification

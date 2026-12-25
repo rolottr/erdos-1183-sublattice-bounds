@@ -14,9 +14,13 @@
     "Erdos1183.lemma_PF",
     "Erdos1183.lemma_PF_H",
     "Erdos1183.x2_doubling",
+    "Erdos1183.cert_exists",
     "Erdos1183.Upstream.f_le_H_max",
     "Erdos1183.Upstream.f_le_ranks",
-    "Erdos1183.Upstream.rank_family_attains"
+    "Erdos1183.Upstream.rank_family_attains",
+    "Erdos1183.Upstream.f_lower_bound",
+    "Erdos1183.Upstream.f_lower_bound_real",
+    "Erdos1183.Upstream.f_lower_bound_beats_53_88"
   ],
   "permitted_axioms": [
     "propext",

@@ -1,25 +1,28 @@
-Erdős Problem #1183 — union/intersection-closed families and the complete maximal-antichain
-upper bound (Lean 4 / Mathlib formalization)
-Copyright 2026 Nicolas Fernando Martini
+Erdős Problem #1183 — union/intersection-closed families, the maximal-antichain upper bound and the
+uniform lower bound `f(n) ≥ 611n/1000 − O(1)` (Lean 4 / Mathlib formalization, version 0.2.0).
 
-This repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+This repository restates, word for word, the definitions IsMonochromatic, f and F from
+FormalConjectures/ErdosProblems/1183.lean of google-deepmind/formal-conjectures
+(commit 064100a8918e62900d24066f9c66a6976d8366bb, Apache-2.0, Copyright 2026 The Formal
+Conjectures Authors). The vendored copy upstream/UPSTREAM_1183.lean keeps its copyright and
+licence header; see upstream/UPSTREAM_COMMIT.txt and upstream/UPSTREAM_PATH.txt.
 
-Third-party notice:
+Mathlib (leanprover-community/mathlib4, Apache-2.0) is used as a lake dependency at the pinned
+revision recorded in lake-manifest.json.
 
-This repository restates, word for word, the definitions `IsMonochromatic`, `f`, and `F` from
-`FormalConjectures/ErdosProblems/1183.lean` of `google-deepmind/formal-conjectures`
-(pinned commit `064100a8918e62900d24066f9c66a6976d8366bb`, original file SHA-256
-`db6b4d8a05a16c9bced8ff28646386f5801c07d543445059c2b050fef991f89e`, 8,086 bytes, Apache-2.0,
-Copyright 2026 The Formal Conjectures Authors):
-  https://github.com/google-deepmind/formal-conjectures/blob/064100a8918e62900d24066f9c66a6976d8366bb/FormalConjectures/ErdosProblems/1183.lean
+Erdős Problem #1183 is due to Paul Erdős; the problem statement is catalogued at
+https://www.erdosproblems.com/1183 and https://www.erdosproblems.ai/ .
 
-A verbatim copy of that file is stored as `upstream/UPSTREAM_1183.lean` (see
-`upstream/UPSTREAM_COMMIT.txt` and `upstream/UPSTREAM_PATH.txt`) and is not imported or compiled.
-No theorem of this repository restates or proves an upstream theorem; `erdos_1183.parts.i`
-remains open and is not claimed here.
-
-Mathlib (`leanprover-community/mathlib4`, Apache-2.0) is used as a Lake dependency at the pinned
-revision recorded in `lake-manifest.json`.
-
-Erdős Problem #1183 is due to Paul Erdős and Stanislaw Ulam; the problem statement is catalogued
-at https://www.erdosproblems.com/1183 and https://erdosproblems.ai/problems/1183 .
+Credit for the rank-word framework. The lower bound of this repository is built on the framework of
+Ali Uyar (ORCID 0009-0005-7490-8446): "Rank Words and a Lower Bound for Monochromatic Sublattices",
+15 December 2026, Zenodo, https://doi.org/10.5281/zenodo.25228116;
+https://aliuyar.dev/math/erdos-ulam-1183-monochromatic-sublattices/; Lean 4.37.0 sources at
+https://github.com/aliuyar1234/verified-discrete-frontiers/tree/main/results/206-erdos-ulam-1183.
+That work proves `f(n) ≥ 53n/88 − O(1)`. What is taken from it is the mathematics: the reduction to
+binary rank words, the three constructions for single colours (called `chain`, `join` and `double`
+here), and the plan of a finite prefix-tree certificate transferred to arbitrary colourings by a
+Ramsey argument. No file of that repository is copied, ported or imported: every line of Lean in
+this repository was written for it, the certificate tree (at the paired ratio 611/500 instead of
+6/5), its 574-module kernel verification, the rounds lemma with its merge accounting and the
+instantiation of the bound are new here. The same recipe system reproduces that work's figure of
+21,616 terminal prefixes at the paired ratio 6/5.
