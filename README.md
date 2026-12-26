@@ -20,13 +20,14 @@ repository restates or re-proves an upstream theorem.
 **For every `n`, `611 * n ≤ 1000 * f n + 611 * need 62 62`**, i.e.
 `f(n) ≥ 611n/1000 − 611·N/1000` with the explicit constant `N = need 62 62`
 (`Erdos1183.Upstream.f_lower_bound`, over the naturals; `f_lower_bound_real` over the reals).
-The coefficient `611/1000 = 0.611` is strictly larger than `53/88 = 0.60227…`, the coefficient of
-the published `53n/88 − O(1)` bound of Ali Uyar (15 December 2026), and `f_lower_bound_beats_53_88`
-states the bound in that form. The earlier linear lower bounds for `f` are the chain bound
-`(n + 1)/2` and `11n/20` (stated by Bhattacharjee, Mandal and Bhattacharya on their Zenodo record
-of 14 October 2026, for families closed under union and intersection; cited without judgment). The
-additive constant is a tower of 62 Ramsey numbers: the statement is uniform in `n`, and the slope
-is the point.
+Put plainly, the additive constant here is a huge Ramsey number (a tower of 62 hypergraph Ramsey
+numbers), so the bound is only non-trivial for astronomically large `n`; the statement is uniform
+in `n`, and the slope is the point. The coefficient `611/1000 = 0.611` is strictly larger than
+`53/88 = 0.60227…`, the coefficient of the published `53n/88 − O(1)` bound of Ali Uyar (15
+December 2026), and `f_lower_bound_beats_53_88` states the bound in that form. The earlier linear
+lower bounds for `f` are the chain bound `(n + 1)/2` and `11n/20` (stated by Bhattacharjee,
+Mandal and Bhattacharya on their Zenodo record of 14 October 2026, for families closed under union
+and intersection; cited without judgment).
 
 How it is proved (everything below is a Lean theorem; nothing is assumed):
 
